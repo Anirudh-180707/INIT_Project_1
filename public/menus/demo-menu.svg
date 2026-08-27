@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200">
+<rect width="900" height="1200" fill="#f2eee7"/>
+<rect x="48" y="48" width="804" height="1104" rx="18" fill="#fffdf9" stroke="#d8d1c5" stroke-width="3"/>
+<text x="450" y="135" text-anchor="middle" font-family="Arial" font-size="54" font-weight="700" fill="#181818">FOOD! — DEMO MENU</text>
+<text x="450" y="180" text-anchor="middle" font-family="Arial" font-size="24" fill="#666">Temporary placeholder for the frontend prototype</text>
+<g font-family="Arial" fill="#202020">
+<text x="105" y="275" font-size="32" font-weight="700">Breakfast</text>
+<text x="125" y="330" font-size="25">Idli &amp; Vada</text><text x="700" y="330" font-size="25">₹40</text>
+<text x="125" y="375" font-size="25">Dosa</text><text x="700" y="375" font-size="25">₹50</text>
+<text x="105" y="475" font-size="32" font-weight="700">Main Course</text>
+<text x="125" y="530" font-size="25">Meals</text><text x="700" y="530" font-size="25">₹80</text>
+<text x="125" y="575" font-size="25">Biryani</text><text x="700" y="575" font-size="25">₹100</text>
+<text x="125" y="620" font-size="25">Fried Rice</text><text x="700" y="620" font-size="25">₹90</text>
+<text x="105" y="720" font-size="32" font-weight="700">Snacks</text>
+<text x="125" y="775" font-size="25">Samosa</text><text x="700" y="775" font-size="25">₹20</text>
+<text x="125" y="820" font-size="25">Puffs</text><text x="700" y="820" font-size="25">₹25</text>
+<text x="105" y="920" font-size="32" font-weight="700">Drinks</text>
+<text x="125" y="975" font-size="25">Tea</text><text x="700" y="975" font-size="25">₹15</text>
+<text x="125" y="1020" font-size="25">Coffee</text><text x="700" y="1020" font-size="25">₹20</text>
+</g>
+<text x="450" y="1090" text-anchor="middle" font-family="Arial" font-size="22" fill="#888">Replace this file with the canteen's real menu later.</text>
+</svg>
